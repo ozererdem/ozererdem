@@ -1,10 +1,10 @@
 # Ozer Baris Erdem
 
-### IT Infrastructure | Systems & Network Administration | Linux | Microsoft Cloud | GIS | Quality Management
+**IT Infrastructure | Systems & Network Administration | Linux | Microsoft Cloud | GIS | Quality Management**
 
-**Location:** Linz, Upper Austria, Austria
+📍 Linz, Upper Austria, Austria
 
-**Professional Focus:** IT Infrastructure, Windows & Linux Administration, Network Engineering, Microsoft Technologies, GIS & Geospatial Data Engineering, Quality Assurance and Technical Consulting.
+**Professional Focus:** IT Infrastructure, Windows & Linux Administration, Network Engineering, Microsoft Technologies, Enterprise Device Management, GIS & Geospatial Data Engineering, Quality Assurance and Technical Consulting.
 
 ---
 
@@ -18,13 +18,13 @@ My technical development is supported by hands-on laboratory projects, structure
 
 I also continue to develop expertise in GIS technologies, geospatial data integration, engineering quality management and ISO management systems.
 
-Based in Upper Austria, I am also actively improving my understanding of regional Austrian German and Upper Austrian dialect to strengthen everyday and professional communication.
+Based in Upper Austria, I am actively improving my understanding of regional Austrian German and Upper Austrian dialect to strengthen everyday and professional communication.
 
 My professional approach combines engineering discipline, technical precision, systematic problem-solving and continuous learning.
 
 ---
 
-# 1. IT Infrastructure & Windows Systems Administration
+## 1. IT Infrastructure & Windows Systems Administration
 
 Developing practical expertise in enterprise Windows infrastructure, systems administration and IT support.
 
@@ -59,11 +59,11 @@ Hands-on laboratory activities:
 - PowerShell administration
 - Infrastructure troubleshooting
 
-**Repository:** [it-support-lab](https://github.com/ozererdem/it-support-lab)
+**Repository:** `it-support-lab`
 
 ---
 
-# 2. Linux System Administration & LPIC-1
+## 2. Linux System Administration & LPIC-1
 
 Building practical Linux administration skills through hands-on laboratory exercises and structured LPIC-1 certification preparation.
 
@@ -118,7 +118,7 @@ Learning areas include:
 
 ---
 
-# 3. Network Engineering & Cisco CCNA
+## 3. Network Engineering & Cisco CCNA
 
 Developing network engineering capabilities through structured CCNA preparation, networking theory and practical laboratory exercises.
 
@@ -169,7 +169,7 @@ Learning areas:
 
 ---
 
-# 4. Microsoft Cloud, Identity & Endpoint Security
+## 4. Microsoft Cloud, Identity & Endpoint Security
 
 Developing expertise in Microsoft enterprise technologies and modern infrastructure administration.
 
@@ -201,7 +201,7 @@ Developing expertise in Microsoft enterprise technologies and modern infrastruct
 
 ---
 
-# 5. macOS & Apple Device Support
+## 5. macOS & Apple Device Support
 
 Developing practical knowledge of macOS administration, Apple device support and enterprise endpoint environments.
 
@@ -227,41 +227,184 @@ Developing practical knowledge of macOS administration, Apple device support and
 - Understand enterprise Apple device management.
 - Document repeatable support procedures.
 
-**6.Planned Repository:** `macos-enterprise-support`
-## Enterprise Device Management (EDE)
+**Planned Repository:** `macos-enterprise-support`
+
+---
+
+## 6. Enterprise Device Management (EDE)
 
 **Enterprise IT Infrastructure & Endpoint Administrator**
 
 Practical learning and development focused on enterprise IT infrastructure, endpoint support, hardware integration, secure connectivity and workplace technology.
 
-### Technical Focus Areas
+### A. Hardware & Peripheral Support
 
-- **Hardware & Peripheral Support:** Desktop and laptop hardware, monitors, printers, docking stations and peripheral troubleshooting.
-- **Windows Support:** Windows 11, user profiles, drivers, services, Event Viewer, PowerShell and system diagnostics.
-- **macOS Support:** MacBook troubleshooting, macOS networking, certificates, Wi-Fi and Terminal diagnostics.
-- **Linux Device Support:** Linux hardware recognition, USB devices, permissions, networking and system logs.
-- **Network Integration & Security:** Ethernet, Wi-Fi, DHCP, DNS, VLAN, VPN, 802.1X, RADIUS and certificate-based authentication.
-- **Endpoint Management:** Microsoft Intune, MDM, device enrollment, compliance, BitLocker, FileVault and Apple device management.
-- **Identity & Access Management:** Active Directory, Microsoft Entra ID, MFA, SSO and authentication troubleshooting.
-- **Microsoft 365:** Teams, Outlook, SharePoint, OneDrive and user access support.
-- **Hardware Integration:** USB-C, Thunderbolt, docking stations, HDMI, DisplayPort, multi-monitor configurations and drivers.
-- **Engineering Workstations:** Dell Precision, HP Z Workstations, Lenovo ThinkStation, GPU troubleshooting, CAD performance and license connectivity.
-- **Meeting Room & AV Support:** Microsoft Teams Rooms, Logitech, Yealink, cameras, microphones, headsets, speakers and presentation systems.
-- **Conference & Event Support:** Hybrid meetings, presentation equipment, microphones, projectors and internal event technology.
-- **Remote Support:** Secure remote access, VPN connectivity, external lab access and distributed user support.
-- **IT Service Operations:** Incident management, service requests, impact assessment, prioritisation, escalation, verification and documentation.
+- Desktop and laptop hardware
+- Monitors, printers and peripheral devices
+- Hardware diagnostics and troubleshooting
+- Device compatibility and connectivity
 
-### Practical Troubleshooting Approach
+### B. Windows Operating Systems
 
-1. Identify the problem and affected users.
-2. Assess business impact and urgency.
-3. Prioritise incidents according to their impact.
-4. Diagnose hardware, operating system, application, network or identity-related causes.
-5. Resolve or escalate with technical evidence.
-6. Verify functionality and security.
-7. Document the resolution and close the ticket.
+- Windows 11 system administration and troubleshooting
+- User sessions and profiles
+- Windows Update
+- Device Manager and driver issues
+- Windows Services and Task Manager
+- Event Viewer
+- PowerShell and CMD diagnostics
+- Disk, partition and BitLocker fundamentals
 
-### Integrated Practical Scenarios
+### C. macOS Device Support
+
+- macOS device and operating system support
+- MacBook hardware and connectivity issues
+- Wi-Fi and network diagnostics
+- Basic Terminal troubleshooting
+- Enterprise Wi-Fi and certificate-related issues
+- Windows and macOS comparative troubleshooting
+
+### D. Linux Device Support
+
+- Linux device support
+- Terminal and essential commands
+- USB device recognition
+- Hardware and application permissions
+- Network connectivity and basic log inspection
+
+### E. Network Integration
+
+- Ethernet and RJ45
+- Cat5e, Cat6 and Cat6A cabling
+- Network adapters and docking station connectivity
+- Wi-Fi standards
+- DHCP and IP addressing
+- DNS and default gateway
+- APIPA
+- VLAN fundamentals
+- Network diagnostic commands across Windows, macOS and Linux
+
+### F. Network Security & Secure Connectivity
+
+- VLAN and network segmentation
+- VPN connectivity
+- 802.1X
+- RADIUS
+- EAP
+- Certificate-based authentication
+- Corporate Wi-Fi
+- External laboratory connectivity
+- Security-related escalation procedures
+
+### G. Endpoint Management
+
+- Microsoft Intune
+- Windows device management
+- macOS device management
+- Linux endpoint support concepts
+- Device enrollment
+- Compliance policies
+- BitLocker and FileVault status
+- Apple Business Manager
+- Jamf Pro concepts
+- Application and device management
+
+### H. Identity & Access Management
+
+- Windows Login
+- Active Directory
+- Microsoft Entra ID
+- Multi-Factor Authentication (MFA)
+- Microsoft Authenticator
+- Single Sign-On (SSO)
+- Password and account lockout troubleshooting
+- User access issues
+- Authentication diagnostics
+
+### I. Microsoft 365 & Business Applications
+
+- Microsoft Outlook
+- Microsoft Teams
+- SharePoint
+- OneDrive
+- Microsoft Office applications
+- Licensing and user access
+- SSO and MFA-related application issues
+
+### J. USB-C, Docking & Display Systems
+
+- USB-C
+- Thunderbolt
+- Docking stations
+- DisplayPort and HDMI
+- Multi-monitor configurations
+- USB Power Delivery
+- Ethernet through docking stations
+- Firmware and driver troubleshooting
+
+### K. Engineering Software & Workstations
+
+- Engineering workstation environments
+- Dell Precision
+- HP Z Workstations
+- Lenovo ThinkStation
+- Intel and AMD platforms
+- NVIDIA RTX Professional
+- AMD Radeon PRO
+- CAD performance troubleshooting
+- GPU and driver diagnostics
+- CAD license server connectivity
+- Floating license concepts
+
+**Previous case studies:**
+
+- EDE-0111: Shared CAD license issue affecting Windows and macOS devices.
+- EDE-0112: GPU and CAD performance troubleshooting on a Dell Precision workstation.
+
+### L. Meeting Rooms & AV Systems
+
+- Microsoft Teams Rooms
+- Cameras and microphones
+- Headsets and speakers
+- Logitech and Yealink equipment
+- Screen sharing and presentation systems
+- HDMI and USB connectivity
+- Pre-meeting technical checks
+
+### M. Conference & Event Support
+
+- Internal conference preparation
+- Presentation computers
+- Microphones and audio systems
+- Projectors and displays
+- Hybrid meetings
+- Live event technical support
+
+### N. Remote Support & External Labs
+
+- Remote support tools
+- VPN-based access
+- External laboratory connectivity
+- Support for geographically distributed employees
+- Secure remote troubleshooting
+- Technical evidence collection
+
+### O. Incident Management & Service Operations
+
+- Ticket creation
+- Incident and Service Request management
+- Incident prioritisation
+- Business impact assessment
+- Root Cause Analysis
+- Escalation procedures
+- Change and rollback concepts
+- Resolution verification
+- Ticket closure
+- Technical documentation
+
+### P. Integrated EDE Practical Assessment
+
+Integrated workplace scenarios:
 
 - Windows and network connectivity
 - macOS and identity authentication
@@ -270,14 +413,25 @@ Practical learning and development focused on enterprise IT infrastructure, endp
 - Intune enrollment and device compliance
 - MFA and Microsoft 365 access
 - CAD, GPU and license server troubleshooting
-- Meeting room and AV system support
-- Secure external lab connectivity
-- Multi-user incidents involving several IT components
+- Conference room and AV system support
+- Secure external laboratory connectivity
+- Multi-user incidents involving multiple IT components
 
-*Practical development is ongoing. Individual technologies and scenarios are documented as they are studied, tested and validated in the lab.*
+### Practical Troubleshooting Methodology
+
+1. **Identify:** Determine the problem and affected users.
+2. **Assess:** Evaluate business impact and urgency.
+3. **Prioritise:** Assign incident priority according to impact and urgency.
+4. **Diagnose:** Investigate hardware, operating system, application, network and identity-related causes.
+5. **Resolve or Escalate:** Apply an appropriate solution or escalate with technical evidence.
+6. **Verify:** Confirm functionality and security.
+7. **Document:** Record the resolution and close the ticket.
+
+**Development Status:** Practical learning and development are ongoing. Individual technologies and scenarios are documented as they are studied, tested and validated in the lab.
+
 ---
 
-# 7. GIS & Geospatial Data Engineering
+## 7. GIS & Geospatial Data Engineering
 
 Combining geological and geotechnical engineering experience with geospatial technologies and infrastructure data management.
 
@@ -311,13 +465,13 @@ Potential deliverables:
 
 ### Featured Project
 
-[COMMUNAL-GIS-INTEGRATION](https://github.com/ozererdem/COMMUNAL-GIS-INTEGRATION)
+**COMMUNAL-GIS-INTEGRATION**
 
 Municipal GIS Data Integration and Quality Assurance.
 
 ---
 
-# 8. Quality Management, ISO & Information Security
+## 8. Quality Management, ISO & Information Security
 
 Building on more than two decades of engineering quality assurance and international infrastructure project experience.
 
@@ -348,11 +502,11 @@ Developing capabilities and potential consulting services in:
 - Engineering Quality Assurance
 - Audit Preparation Documentation
 
-*Standards knowledge and consulting development are distinguished from formal auditor qualifications, certifications and independently delivered consulting engagements.*
+Standards knowledge and consulting development are distinguished from formal auditor qualifications, certifications and independently delivered consulting engagements.
 
 ---
 
-# 9. Engineering & International Project Experience
+## 9. Engineering & International Project Experience
 
 Over 20 years of international professional experience in engineering and infrastructure projects.
 
@@ -378,7 +532,7 @@ Professional experience in international infrastructure construction and quality
 
 ---
 
-# 10. SAP & Enterprise Business Systems
+## 10. SAP & Enterprise Business Systems
 
 Developing knowledge of enterprise business processes and integrated information systems.
 
@@ -391,13 +545,13 @@ Developing knowledge of enterprise business processes and integrated information
 - Product Lifecycle Management (PLM)
 - Enterprise Business Processes
 
-**Repository:** [sap-learning](https://github.com/ozererdem/sap-learning)
+**Repository:** `sap-learning`
 
 ---
 
-# 11. Upper Austrian Dialect & Regional Communication
+## 11. Upper Austrian Dialect & Regional Communication
 
-### Oberösterreichisch | Regional German | Everyday Communication
+**Oberösterreichisch | Regional German | Everyday Communication**
 
 Living in Upper Austria for six years has motivated me to go beyond Standard German and develop a better understanding of local speech, regional expressions, pronunciation and everyday communication.
 
@@ -406,7 +560,7 @@ Although I have developed my Standard German skills, understanding the language 
 ### Learning Objectives
 
 - Understand commonly used Upper Austrian expressions.
-- Recognize differences between Standard German and regional speech.
+- Recognise differences between Standard German and regional speech.
 - Improve listening comprehension.
 - Learn regional vocabulary and pronunciation.
 - Communicate more naturally with colleagues and neighbours.
@@ -416,6 +570,7 @@ Although I have developed my Standard German skills, understanding the language 
 ### Learning Areas
 
 **Regional Vocabulary**
+
 - Greetings and informal expressions
 - Everyday words
 - Food and shopping
@@ -423,12 +578,14 @@ Although I have developed my Standard German skills, understanding the language 
 - Common regional phrases
 
 **Pronunciation**
+
 - Regional pronunciation patterns
 - Differences from Standard German
 - Listening and repetition exercises
 - Frequently misunderstood words
 
 **Workplace Communication**
+
 - Conversations with colleagues
 - Office small talk
 - IT support communication
@@ -436,6 +593,7 @@ Although I have developed my Standard German skills, understanding the language 
 - Informal workplace expressions
 
 **Listening & Speaking**
+
 - Authentic regional audio resources
 - Short listening exercises
 - Daily speaking practice
@@ -444,21 +602,21 @@ Although I have developed my Standard German skills, understanding the language 
 
 ### Learning Method
 
-1. Listen to authentic regional speech.
-2. Identify unfamiliar expressions.
-3. Compare them with Standard German.
-4. Record vocabulary and example sentences.
-5. Practise pronunciation.
-6. Use expressions in real conversations.
-7. Document progress in GitHub.
+- Listen to authentic regional speech.
+- Identify unfamiliar expressions.
+- Compare them with Standard German.
+- Record vocabulary and example sentences.
+- Practise pronunciation.
+- Use expressions in real conversations.
+- Document progress in GitHub.
 
 **Planned Repository:** `upper-austrian-dialect-learning`
 
-*Regional vocabulary and pronunciation can differ across Upper Austria. This learning project focuses primarily on Linz and its surrounding areas.*
+Regional vocabulary and pronunciation can differ across Upper Austria. This learning project focuses primarily on Linz and its surrounding areas.
 
 ---
 
-# 12. Certifications & Professional Development
+## 12. Certifications & Professional Development
 
 ### Completed
 
@@ -477,11 +635,11 @@ Although I have developed my Standard German skills, understanding the language 
 - ISO/IEC 27001 Information Security Management
 - Upper Austrian Dialect & Regional German
 
-*Certification preparation and learning activities are not represented as completed certifications.*
+Certification preparation and learning activities are not represented as completed certifications.
 
 ---
 
-# 13. Technical Environment & Tools
+## 13. Technical Environment & Tools
 
 | Area | Technologies |
 |---|---|
@@ -500,7 +658,7 @@ Although I have developed my Standard German skills, understanding the language 
 
 ---
 
-# 14. Languages & Communication
+## 14. Languages & Communication
 
 | Language | Proficiency |
 |---|---|
@@ -511,7 +669,7 @@ Although I have developed my Standard German skills, understanding the language 
 
 ---
 
-# 15. Professional Interests & Opportunities
+## 15. Professional Interests & Opportunities
 
 Interested in professional opportunities, technical collaboration and consulting development in Austria and internationally.
 
@@ -520,13 +678,16 @@ Interested in professional opportunities, technical collaboration and consulting
 - Network Engineering and Cisco Networking
 - Microsoft Infrastructure & Cloud Administration
 - Identity and Access Management
+- Enterprise Device Management
 - Endpoint Management & IT Security
+- Hardware and Peripheral Support
+- Meeting Room & AV Support
 - GIS & Geospatial Data Engineering
 - Engineering Quality Assurance
 - ISO Management Systems
 - Technical Consulting
 
-**Based in Linz, Upper Austria, Austria.**
+Based in Linz, Upper Austria, Austria.
 
 Open to professional opportunities across Austria and internationally.
 

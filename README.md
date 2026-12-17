@@ -227,7 +227,7 @@ Developing practical knowledge of macOS administration, Apple device support and
 - Understand enterprise Apple device management.
 - Document repeatable support procedures.
 
-**Planned Repository:** `macos-enterprise-support`
+**6.Planned Repository:** `macos-enterprise-support`
 ## Enterprise Device Management (EDE)
 
 **Enterprise IT Infrastructure & Endpoint Administrator**
@@ -277,7 +277,7 @@ Practical learning and development focused on enterprise IT infrastructure, endp
 *Practical development is ongoing. Individual technologies and scenarios are documented as they are studied, tested and validated in the lab.*
 ---
 
-# 6. GIS & Geospatial Data Engineering
+# 7. GIS & Geospatial Data Engineering
 
 Combining geological and geotechnical engineering experience with geospatial technologies and infrastructure data management.
 
@@ -317,7 +317,7 @@ Municipal GIS Data Integration and Quality Assurance.
 
 ---
 
-# 7. Quality Management, ISO & Information Security
+# 8. Quality Management, ISO & Information Security
 
 Building on more than two decades of engineering quality assurance and international infrastructure project experience.
 
@@ -352,7 +352,7 @@ Developing capabilities and potential consulting services in:
 
 ---
 
-# 8. Engineering & International Project Experience
+# 9. Engineering & International Project Experience
 
 Over 20 years of international professional experience in engineering and infrastructure projects.
 
@@ -378,7 +378,7 @@ Professional experience in international infrastructure construction and quality
 
 ---
 
-# 9. SAP & Enterprise Business Systems
+# 10. SAP & Enterprise Business Systems
 
 Developing knowledge of enterprise business processes and integrated information systems.
 
@@ -395,7 +395,7 @@ Developing knowledge of enterprise business processes and integrated information
 
 ---
 
-# 10. Upper Austrian Dialect & Regional Communication
+# 11. Upper Austrian Dialect & Regional Communication
 
 ### Oberösterreichisch | Regional German | Everyday Communication
 
@@ -458,7 +458,7 @@ Although I have developed my Standard German skills, understanding the language 
 
 ---
 
-# 11. Certifications & Professional Development
+# 12. Certifications & Professional Development
 
 ### Completed
 
@@ -481,7 +481,7 @@ Although I have developed my Standard German skills, understanding the language 
 
 ---
 
-# 12. Technical Environment & Tools
+# 13. Technical Environment & Tools
 
 | Area | Technologies |
 |---|---|
@@ -500,7 +500,7 @@ Although I have developed my Standard German skills, understanding the language 
 
 ---
 
-# 13. Languages & Communication
+# 14. Languages & Communication
 
 | Language | Proficiency |
 |---|---|
@@ -511,7 +511,7 @@ Although I have developed my Standard German skills, understanding the language 
 
 ---
 
-# 14. Professional Interests & Opportunities
+# 15. Professional Interests & Opportunities
 
 Interested in professional opportunities, technical collaboration and consulting development in Austria and internationally.
 

@@ -228,7 +228,53 @@ Developing practical knowledge of macOS administration, Apple device support and
 - Document repeatable support procedures.
 
 **Planned Repository:** `macos-enterprise-support`
+## Enterprise Device Management (EDE)
 
+**Enterprise IT Infrastructure & Endpoint Administrator**
+
+Practical learning and development focused on enterprise IT infrastructure, endpoint support, hardware integration, secure connectivity and workplace technology.
+
+### Technical Focus Areas
+
+- **Hardware & Peripheral Support:** Desktop and laptop hardware, monitors, printers, docking stations and peripheral troubleshooting.
+- **Windows Support:** Windows 11, user profiles, drivers, services, Event Viewer, PowerShell and system diagnostics.
+- **macOS Support:** MacBook troubleshooting, macOS networking, certificates, Wi-Fi and Terminal diagnostics.
+- **Linux Device Support:** Linux hardware recognition, USB devices, permissions, networking and system logs.
+- **Network Integration & Security:** Ethernet, Wi-Fi, DHCP, DNS, VLAN, VPN, 802.1X, RADIUS and certificate-based authentication.
+- **Endpoint Management:** Microsoft Intune, MDM, device enrollment, compliance, BitLocker, FileVault and Apple device management.
+- **Identity & Access Management:** Active Directory, Microsoft Entra ID, MFA, SSO and authentication troubleshooting.
+- **Microsoft 365:** Teams, Outlook, SharePoint, OneDrive and user access support.
+- **Hardware Integration:** USB-C, Thunderbolt, docking stations, HDMI, DisplayPort, multi-monitor configurations and drivers.
+- **Engineering Workstations:** Dell Precision, HP Z Workstations, Lenovo ThinkStation, GPU troubleshooting, CAD performance and license connectivity.
+- **Meeting Room & AV Support:** Microsoft Teams Rooms, Logitech, Yealink, cameras, microphones, headsets, speakers and presentation systems.
+- **Conference & Event Support:** Hybrid meetings, presentation equipment, microphones, projectors and internal event technology.
+- **Remote Support:** Secure remote access, VPN connectivity, external lab access and distributed user support.
+- **IT Service Operations:** Incident management, service requests, impact assessment, prioritisation, escalation, verification and documentation.
+
+### Practical Troubleshooting Approach
+
+1. Identify the problem and affected users.
+2. Assess business impact and urgency.
+3. Prioritise incidents according to their impact.
+4. Diagnose hardware, operating system, application, network or identity-related causes.
+5. Resolve or escalate with technical evidence.
+6. Verify functionality and security.
+7. Document the resolution and close the ticket.
+
+### Integrated Practical Scenarios
+
+- Windows and network connectivity
+- macOS and identity authentication
+- Linux and USB device recognition
+- Docking stations and multi-monitor configurations
+- Intune enrollment and device compliance
+- MFA and Microsoft 365 access
+- CAD, GPU and license server troubleshooting
+- Meeting room and AV system support
+- Secure external lab connectivity
+- Multi-user incidents involving several IT components
+
+*Practical development is ongoing. Individual technologies and scenarios are documented as they are studied, tested and validated in the lab.*
 ---
 
 # 6. GIS & Geospatial Data Engineering
